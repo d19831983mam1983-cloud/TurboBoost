@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tb_window_bg">#05070A</color>
+
+    <style name="Theme.TurboBoost" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/tb_window_bg</item>
+        <item name="android:colorBackground">@color/tb_window_bg</item>
+        <item name="android:statusBarColor">@color/tb_window_bg</item>
+        <item name="android:navigationBarColor">@color/tb_window_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowDisablePreview">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>
